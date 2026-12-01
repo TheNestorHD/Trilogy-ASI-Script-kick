@@ -6,6 +6,7 @@ on:
       - feature/kick-chat-gui-recovery
       - feature/obs-voting-overlay
       - feature/in-game-chat-multistream
+      - build/kick-recovery-2026-12
     paths:
       - "gui-kick-patch/**"
       - ".github/workflows/build-kick-gui.yml"
@@ -84,4 +85,4 @@ jobs:
           name: GTAChaos.KickChat
           path: dist/**
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 90
